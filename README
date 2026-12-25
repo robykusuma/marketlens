@@ -1,0 +1,26 @@
+# MarketLens
+
+Customer & Competitor Intelligence Platform
+
+## Overview
+MarketLens is a data analytics project designed to explore customer preferences, product satisfaction, and competitor positioning using customer review data.
+
+## Objectives
+- Analyze customer preferences and product perceptions.
+- Compare brands and competitor positioning.
+- Identify common product complaints and pain points.
+- Explore factors associated with customer ratings.
+
+## Planned Tech Stack
+- Python
+- Pandas
+- PostgreSQL
+- SQL
+- Power BI
+- Scikit-learn
+
+## Data Source
+Amazon Reviews 2023 — McAuley Lab.
+
+## Project Status
+Phase 0 — Project Setup
